@@ -1,0 +1,24 @@
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+pyfinanzas/
+.env
+
+# Editores
+.vscode/
+.idea/
+
+# Archivos temporales de Excel
+*.xlsx~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+Desktop.ini
