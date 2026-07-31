@@ -1,0 +1,1 @@
+Por favor genera una lista de 10 empresas en la industria de energía renovables que coticen en la bolsa en cinco columnas: ticket, nombre de la empresa, bolsa en que cotiza, breve descripción (2 oraciones). Busca empresas populares de dominio publico.

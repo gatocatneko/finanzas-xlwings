@@ -8,6 +8,7 @@ __pycache__/
 venv/
 pyfinanzas/
 .env
+.env.*
 
 # Editores
 .vscode/
@@ -22,3 +23,10 @@ pyfinanzas/
 # Windows
 Thumbs.db
 Desktop.ini
+
+# Resultados generados
+outputs/
+
+# Archivos del sistema de macOS (por si algún día trabajas en Mac)
+.DS_Store
+
